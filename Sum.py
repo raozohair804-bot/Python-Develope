@@ -7,4 +7,4 @@ class Sum:
         return self.numbers1 + self.numbers2
 
 sum1 = Sum(2, 3)
-print(sum1.calculate_sum())
+print("The sum is equal to :", sum1.calculate_sum())
